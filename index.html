@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe8">
+  <title>Threadly — Wear your point of view</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>THE THREAD EDIT</span><span>Real-world style. No rules.</span><a href="#shop">Explore the drop ↗</a></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Threadly home">threadly<span>®</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#looks">The looks</a><a href="#about">Our mood</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Find your next fit..." aria-label="Search products"></label>
+      <button class="round-action" id="wishlistNav" aria-label="Show saved products">♡ <small id="savedCount">0</small></button>
+      <button class="round-action cart-trigger" data-action="cart" aria-label="Open shopping bag">Bag <small id="cartCount">0</small></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> STYLE IS A MOVING TARGET</div>
+        <h1>Wear your<br><em>point of view.</em></h1>
+        <p>Good clothes. Better combinations. A little bit of main-character energy.</p>
+        <div class="hero-ctas">
+          <a class="pill-button dark" href="#shop">Shop the edit <span>↗</span></a>
+          <a class="text-link" href="#looks">See it styled <span>↓</span></a>
+        </div>
+        <div class="hero-footnote"><span>01 / 03</span><span>Curated for everyday plot twists</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo hero-photo-main"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=88" alt="Streetwear model in an editorial fashion shoot"></div>
+        <div class="hero-photo hero-photo-small"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=650&q=85" alt="Woman in a colourful fashion look"></div>
+        <div class="sticker sticker-orange">NOT<br>JUST<br>AN OUTFIT</div>
+        <div class="hero-caption">THE EVERYDAY<br>ICON EDIT <span>✳</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+      <div class="hero-scroll">SCROLL TO DISCOVER <span>↓</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Threadly style notes"><div class="ticker-track"><span>FIND YOUR FIT ✳</span><span>BREAK THE BASIC ✳</span><span>STYLE IT YOUR WAY ✳</span><span>FIND YOUR FIT ✳</span><span>BREAK THE BASIC ✳</span><span>STYLE IT YOUR WAY ✳</span></div></div>
+
+    <section class="category-band">
+      <div class="section-kicker">THE WARDROBE STARTS HERE</div>
+      <div class="category-tiles">
+        <button class="category-tile men-tile" data-action="category" data-cat="men"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1000&q=85" alt="Men's streetwear outfit"><span>01 / MEN</span><strong>Off-duty<br>uniform.</strong><i>Shop men ↗</i></button>
+        <button class="category-tile women-tile" data-action="category" data-cat="women"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Women's fashion shopping editorial"><span>02 / WOMEN</span><strong>Dress like<br>you mean it.</strong><i>Shop women ↗</i></button>
+        <button class="category-tile all-tile" data-action="category" data-cat="all"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85" alt="Colourful wardrobe and fashion styling"><span>03 / EVERYTHING</span><strong>Your rules.<br>Your rotation.</strong><i>Explore all ↗</i></button>
+      </div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading">
+        <div><div class="section-kicker">CURATED FINDS / 2026</div><h2>Pieces with<br><em>personality.</em></h2></div>
+        <p>Real retailer references and India pricing. Tap a piece to see the details, then build your rotation.</p>
+      </div>
+      <div class="shop-controls">
+        <div class="filter-pills" id="filters">
+          <button class="filter-pill active" data-action="category" data-cat="all">All pieces</button>
+          <button class="filter-pill" data-action="category" data-cat="men">Men</button>
+          <button class="filter-pill" data-action="category" data-cat="women">Women</button>
+          <button class="filter-pill" data-action="category" data-cat="saved">Saved ♡</button>
+        </div>
+        <div class="sort-wrap"><span id="resultCount">12 pieces</span><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      </div>
+      <div class="product-grid" id="grid"></div>
+      <div class="retailer-note">Prices are retailer-listed India prices observed on 10 Dec 2026 and can change with stock, size or promotions. Product links open the retailer for the latest price.</div>
+    </section>
+
+    <section class="look-section" id="looks">
+      <div class="look-top">
+        <div><div class="section-kicker light-kicker">A LITTLE OUTFIT INSPIRATION</div><h2>Put it<br><em>together.</em></h2></div>
+        <p>Don't just buy pieces. Give them a personality. Explore the looks and add a whole fit to your bag.</p>
+      </div>
+      <div class="look-feature">
+        <div class="look-image"><img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=88" alt="Editorial street-style outfit inspiration"><div class="look-image-label">THE WEEKEND<br>UNIFORM <span>✳</span></div></div>
+        <div class="look-side">
+          <div class="look-side-image"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=750&q=85" alt="Woman in an expressive street style look"></div>
+          <div class="look-side-copy"><span>LOOK 01 / THE CITY WALK</span><h3>Easy layers.<br>Zero effort.</h3><button class="outline-light" data-action="look" data-index="0">Shop this mood ↗</button></div>
+        </div>
+      </div>
+      <div class="look-carousel" id="outfits"></div>
+    </section>
+
+    <section class="style-lab section-pad" id="about">
+      <div class="lab-copy"><div class="section-kicker">THE THREADLY STYLE LAB</div><h2>Make the<br><em>look yours.</em></h2><p>Pick a mood. We'll remix the colours and show you a fresh direction. It's your wardrobe — play with it.</p>
+        <div class="mood-buttons"><button class="mood active" data-mood="electric">Electric</button><button class="mood" data-mood="earth">Earthy</button><button class="mood" data-mood="soft">Soft</button><button class="mood" data-mood="night">After dark</button></div>
+        <button class="pill-button dark" id="shuffleLook">Remix my mood <span>✳</span></button>
+      </div>
+      <div class="lab-stage" id="labStage"><div class="lab-orb orb-a"></div><div class="lab-orb orb-b"></div><div class="lab-word" id="labWord">ELECTRIC<br>ENERGY</div><div class="lab-photo"><img id="labImage" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=850&q=85" alt="Style lab outfit preview"></div><div class="lab-chip" id="labChip">COLOUR STORY 01</div><div class="lab-spark">✳</div></div>
+    </section>
+
+    <section class="newsletter">
+      <div><div class="section-kicker light-kicker">GOOD TASTE, OCCASIONALLY IN YOUR INBOX</div><h2>Stay in the<br><em>loop.</em></h2></div>
+      <form id="newsletterForm"><label for="email">Your email address</label><div class="email-row"><input type="email" id="email" placeholder="you@somewhere.com" required><button type="submit">Count me in ↗</button></div><small>No spam. Just style notes and new drops.</small></form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#">threadly<span>®</span></a><span>Wear your point of view. © 2026 Threadly concept store.</span><a href="#top">Back to top ↑</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><div><span class="section-kicker">YOUR SELECTION</span><h2>Your bag<span id="bagSub"> (0)</span></h2></div><button class="close-btn" data-action="close" aria-label="Close bag">×</button></div><div class="drawer-body" id="cartBody"></div><div class="drawer-bottom"><div class="total-row"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p>Shipping and retailer checkout are handled on the retailer's website.</p><button class="pill-button dark full" data-action="checkout">Continue shopping ↗</button></div></aside>
+
+  <div class="quick-view" id="quickView" role="dialog" aria-modal="true" aria-label="Product details"><button class="close-btn quick-close" data-action="close" aria-label="Close details">×</button><div class="quick-photo" id="quickPhoto"></div><div class="quick-info" id="quickInfo"></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  
+<script src="data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="auth.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
